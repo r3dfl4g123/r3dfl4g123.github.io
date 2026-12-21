@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML para sa baguhan: Gawin ang una mong web page | TechTuro PH</title>
+<meta name="description" content="Alamin ang mga pangunahing HTML tag at gumawa ng sarili mong web page gamit lang ang Notepad at browser.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/html-para-sa-baguhan.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html" aria-current="page">Web Development</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/web-development.html">Web Development</a></p>
+<article>
+<h1>HTML para sa baguhan: Gawin ang una mong web page</h1>
+<p class="meta">Web Development &middot; Disyembre 21, 2026</p>
+
+<p>Ang <strong>HTML</strong> (HyperText Markup Language) ang pundasyon ng bawat website. Ito ang nagsasabi sa browser kung ano ang heading, talata, larawan at link. Hindi mo kailangan ng mamahaling software: sapat na ang text editor at browser.</p>
+<h2>Ano ang kailangan mo</h2>
+<ul><li>Text editor: Notepad (kasama na sa Windows) o ang libreng <strong>Visual Studio Code</strong></li><li>Browser: Chrome, Edge o Firefox</li></ul>
+<h2>Hakbang 1: Gumawa ng file</h2>
+<p>Gumawa ng bagong folder, halimbawa <code>unang-website</code>. Sa loob nito, gumawa ng file na <code>index.html</code>. Siguraduhing <code>.html</code> ang dulo at hindi <code>.txt</code>.</p>
+<h2>Hakbang 2: Isulat ang basic na istruktura</h2>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="fil"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;Ang Una Kong Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Kumusta, mundo!&lt;/h1&gt;
+  &lt;p&gt;Ito ang una kong web page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<p>I-save, tapos i-double-click ang file. Bubukas ito sa browser at makikita mo ang heading at talata.</p>
+<h2>Mga pangunahing tag na dapat mong alam</h2>
+<ul>
+<li><code>&lt;h1&gt;</code> hanggang <code>&lt;h6&gt;</code>: mga heading, mula pinakamalaki hanggang pinakamaliit</li>
+<li><code>&lt;p&gt;</code>: talata</li>
+<li><code>&lt;a href="https://example.com"&gt;Link&lt;/a&gt;</code>: link papunta sa ibang page</li>
+<li><code>&lt;img src="larawan.jpg" alt="Paglalarawan"&gt;</code>: larawan. Laging lagyan ng <code>alt</code> para sa accessibility.</li>
+<li><code>&lt;ul&gt;</code> at <code>&lt;li&gt;</code>: listahan na may bullet; <code>&lt;ol&gt;</code> para sa may numero</li>
+<li><code>&lt;div&gt;</code>: lalagyan para sa pag-aayos ng layout</li>
+</ul>
+<h2>Hakbang 3: Magdagdag ng listahan at link</h2>
+<pre><code>&lt;h2&gt;Mga paborito kong pagkain&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;Adobo&lt;/li&gt;
+  &lt;li&gt;Sinigang&lt;/li&gt;
+  &lt;li&gt;Pancit&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Matuto pa sa &lt;a href="https://developer.mozilla.org"&gt;MDN Web Docs&lt;/a&gt;.&lt;/p&gt;</code></pre>
+<h2>Mga karaniwang pagkakamali</h2>
+<ul><li><strong>Nakalimutang isara ang tag.</strong> Karamihan ng tag ay may pambukas at pansara, tulad ng <code>&lt;p&gt;</code> at <code>&lt;/p&gt;</code>.</li><li><strong>Maling path ng larawan.</strong> Kung nasa parehong folder ang larawan, pangalan lang ng file ang ilagay.</li><li><strong>Kakaibang letra (hal. ñ) na sira.</strong> Siguraduhing may <code>&lt;meta charset="utf-8"&gt;</code>.</li></ul>
+<h2>Sunod na hakbang</h2>
+<p>Kapag kabisado mo na ang HTML, pagandahin ang itsura gamit ang CSS. Basahin ang <a href="css-flexbox-at-grid.html">CSS Flexbox at Grid</a>.</p>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Web Development</h2><ul><li><a href="css-flexbox-at-grid.html">CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout</a></li><li><a href="javascript-basics.html">JavaScript basics: Variables, function at events</a></li><li><a href="libreng-website-github-pages.html">Paano gumawa ng libreng website gamit ang GitHub Pages</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

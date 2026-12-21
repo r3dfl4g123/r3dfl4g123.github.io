@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout | TechTuro PH</title>
+<meta name="description" content="Matutunan kung kailan gagamitin ang Flexbox at kailan ang CSS Grid, may mga halimbawang pwedeng kopyahin.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/css-flexbox-at-grid.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html" aria-current="page">Web Development</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/web-development.html">Web Development</a></p>
+<article>
+<h1>CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout</h1>
+<p class="meta">Web Development &middot; Disyembre 21, 2026</p>
+
+<p>Dati, mahirap ayusin ang layout ng website. Ngayon, dalawang feature ng CSS ang halos sumasagot sa lahat: <strong>Flexbox</strong> at <strong>Grid</strong>.</p>
+<h2>Kailan gagamitin ang alin</h2>
+<ul><li><strong>Flexbox:</strong> para sa isang direksyon, isang hilera o isang kolum. Halimbawa: navigation bar, hanay ng mga button.</li><li><strong>Grid:</strong> para sa dalawang direksyon, hilera at kolum nang sabay. Halimbawa: gallery ng mga larawan, layout ng buong page.</li></ul>
+<h2>Flexbox: navigation bar</h2>
+<pre><code>&lt;nav class="menu"&gt;
+  &lt;a href="#"&gt;Home&lt;/a&gt;
+  &lt;a href="#"&gt;Tutorials&lt;/a&gt;
+  &lt;a href="#"&gt;Contact&lt;/a&gt;
+&lt;/nav&gt;
+
+.menu {
+  display: flex;
+  justify-content: space-between; /* pagitan sa pahalang */
+  align-items: center;            /* gitna sa patayo */
+  gap: 16px;
+}</code></pre>
+<p>Mga mahalagang property:</p>
+<ul><li><code>justify-content</code>: ayos sa pangunahing direksyon (<code>flex-start</code>, <code>center</code>, <code>space-between</code>)</li><li><code>align-items</code>: ayos sa kabilang direksyon</li><li><code>flex-direction: column</code>: gawing patayo ang ayos</li><li><code>flex-wrap: wrap</code>: lumipat sa susunod na linya kapag kulang ang lapad</li></ul>
+<h2>Paano igitna ang kahit ano</h2>
+<pre><code>.lalagyan {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}</code></pre>
+<h2>Grid: responsive na gallery</h2>
+<pre><code>.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}</code></pre>
+<p>Ang linyang <code>repeat(auto-fill, minmax(200px, 1fr))</code> ang sikreto: awtomatikong dadami o mababawasan ang kolum depende sa lapad ng screen, kaya gumagana ito sa cellphone at desktop nang walang media query.</p>
+<h2>Grid: layout ng buong page</h2>
+<pre><code>.page {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  gap: 16px;
+}
+header  { grid-area: header; }
+aside   { grid-area: sidebar; }
+main    { grid-area: main; }
+footer  { grid-area: footer; }
+
+@media (max-width: 700px) {
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-areas: "header" "main" "sidebar" "footer";
+  }
+}</code></pre>
+<h2>Tip</h2>
+<p>Pwede mong pagsamahin ang dalawa: Grid para sa malaking layout ng page, Flexbox para sa maliliit na bahagi sa loob nito. Gamitin ang <strong>Inspect</strong> (pindutin ang F12) sa Chrome para makita ang mga grid at flex line habang nag-aayos.</p>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Web Development</h2><ul><li><a href="html-para-sa-baguhan.html">HTML para sa baguhan: Gawin ang una mong web page</a></li><li><a href="javascript-basics.html">JavaScript basics: Variables, function at events</a></li><li><a href="libreng-website-github-pages.html">Paano gumawa ng libreng website gamit ang GitHub Pages</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

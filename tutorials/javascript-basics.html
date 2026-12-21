@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript basics: Variables, function at events | TechTuro PH</title>
+<meta name="description" content="Panimulang gabay sa JavaScript: paano mag-imbak ng data, gumawa ng function, at sumagot sa click ng user.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/javascript-basics.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html" aria-current="page">Web Development</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/web-development.html">Web Development</a></p>
+<article>
+<h1>JavaScript basics: Variables, function at events</h1>
+<p class="meta">Web Development &middot; Disyembre 21, 2026</p>
+
+<p>Kung ang HTML ang istruktura at ang CSS ang disenyo, ang <strong>JavaScript</strong> ang nagbibigay-buhay sa website: mga button na may ginagawa, form na nagche-check ng input, at content na nagbabago nang hindi nire-reload ang page.</p>
+<h2>Saan isusulat ang JavaScript</h2>
+<pre><code>&lt;script src="app.js"&gt;&lt;/script&gt;</code></pre>
+<p>Ilagay ito bago ang <code>&lt;/body&gt;</code>. Para makita ang output at error, buksan ang <strong>Console</strong> (F12, tapos tab na Console).</p>
+<h2>Variables</h2>
+<pre><code>const pangalan = "Juan";  // hindi na papalitan
+let edad = 20;            // pwedeng palitan
+edad = edad + 1;
+console.log(pangalan + " ay " + edad + " taong gulang");</code></pre>
+<p>Gamitin ang <code>const</code> bilang default, at <code>let</code> lang kapag kailangang baguhin ang value. Iwasan ang lumang <code>var</code>.</p>
+<h2>Mga uri ng data</h2>
+<ul><li>String: <code>"Kumusta"</code></li><li>Number: <code>42</code>, <code>3.14</code></li><li>Boolean: <code>true</code>, <code>false</code></li><li>Array: <code>["mansanas", "saging"]</code></li><li>Object: <code>{ pangalan: "Ana", edad: 21 }</code></li></ul>
+<h2>Functions</h2>
+<pre><code>function kabuuan(presyo, dami) {
+  return presyo * dami;
+}
+console.log(kabuuan(25, 4)); // 100
+
+// arrow function, mas maikling paraan
+const may_vat = (halaga) =&gt; halaga * 1.12;</code></pre>
+<h2>Kondisyon at loop</h2>
+<pre><code>const marka = 85;
+if (marka &gt;= 75) {
+  console.log("Pasado");
+} else {
+  console.log("Bagsak");
+}
+
+const prutas = ["mangga", "saging", "pinya"];
+for (const p of prutas) {
+  console.log(p);
+}</code></pre>
+<h2>Events: sumagot sa click</h2>
+<pre><code>&lt;button id="bilang"&gt;Pindutin ako&lt;/button&gt;
+&lt;p id="output"&gt;0&lt;/p&gt;
+
+const button = document.getElementById("bilang");
+const output = document.getElementById("output");
+let count = 0;
+
+button.addEventListener("click", () =&gt; {
+  count++;
+  output.textContent = count;
+});</code></pre>
+<p>Iyan ang pinakasimpleng interactive na page: tuwing pipindutin ang button, tataas ang numero.</p>
+<h2>Mga tip</h2>
+<ul><li>Gamitin ang <code>===</code> sa paghahambing, hindi <code>==</code>.</li><li>Basahin ang pulang error sa Console: kadalasan sinasabi nito ang eksaktong linya ng mali.</li><li>Gumawa ng maliliit na project: calculator, to-do list, o quiz. Doon ka pinakamabilis matututo.</li></ul>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Web Development</h2><ul><li><a href="html-para-sa-baguhan.html">HTML para sa baguhan: Gawin ang una mong web page</a></li><li><a href="css-flexbox-at-grid.html">CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout</a></li><li><a href="libreng-website-github-pages.html">Paano gumawa ng libreng website gamit ang GitHub Pages</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

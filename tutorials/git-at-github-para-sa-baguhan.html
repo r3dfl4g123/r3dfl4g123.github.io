@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git at GitHub para sa baguhan: commit, push at pull | TechTuro PH</title>
+<meta name="description" content="Unawain ang Git at GitHub at matutunan ang mga pinakamadalas na command sa tamang pagkakasunod.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/git-at-github-para-sa-baguhan.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html">Web Development</a></li><li><a href="../topics/programming.html" aria-current="page">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/programming.html">Programming</a></p>
+<article>
+<h1>Git at GitHub para sa baguhan: commit, push at pull</h1>
+<p class="meta">Programming &middot; Disyembre 21, 2026</p>
+
+<p>Ang <strong>Git</strong> ay programa na nagtatala ng bawat pagbabago sa code mo, parang "save point" sa laro. Ang <strong>GitHub</strong> naman ay website kung saan mo iniimbak online ang mga Git project para may backup at para makapag-collaborate.</p>
+<h2>Pag-install</h2>
+<p>I-download ang Git mula sa <strong>git-scm.com</strong> at i-install gamit ang mga default na setting. Pagkatapos, itakda ang pangalan at email mo (isang beses lang):</p>
+<pre><code>git config --global user.name "Pangalan Mo"
+git config --global user.email "email@halimbawa.com"</code></pre>
+<h2>Ang pangunahing daloy</h2>
+<pre><code>git init                 # gawing Git project ang folder
+git add .                # ihanda ang lahat ng binago
+git commit -m "Unang bersyon"   # i-save bilang snapshot
+git status               # tingnan kung ano ang nabago
+git log --oneline        # tingnan ang kasaysayan</code></pre>
+<h2>Ikonekta sa GitHub</h2>
+<ol><li>Gumawa ng bagong repository sa GitHub (walang README para malinis).</li><li>Kopyahin ang URL ng repo at patakbuhin:</li></ol>
+<pre><code>git remote add origin https://github.com/username/pangalan-ng-repo.git
+git branch -M main
+git push -u origin main</code></pre>
+<p>Sa susunod, <code>git push</code> na lang ang kailangan.</p>
+<h2>Kunin ang pinakabago</h2>
+<pre><code>git pull       # kunin ang mga pagbabago mula sa GitHub
+git clone URL  # kopyahin ang buong project sa bagong computer</code></pre>
+<h2>Magandang commit message</h2>
+<p>Isulat kung <em>ano</em> ang ginawa, maikli at malinaw: "Ayusin ang layout ng menu sa mobile" ay mas mabuti kaysa "update".</p>
+<h2>Mga dapat iwasan</h2>
+<ul><li><strong>Huwag i-commit ang password o API key.</strong> Gumawa ng file na <code>.gitignore</code> at ilagay doon ang mga file na hindi dapat i-upload, tulad ng <code>.env</code>.</li><li>Huwag gamitin ang <code>git push --force</code> kung hindi mo alam ang epekto. Pwedeng mabura ang gawa ng iba.</li><li>Mag-commit nang madalas at maliliit, hindi isang malaking commit sa dulo ng linggo.</li></ul>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Programming</h2><ul><li><a href="mag-install-ng-python-sa-windows.html">Paano mag-install ng Python sa Windows at patakbuhin ang unang script</a></li><li><a href="python-auto-rename-ng-files.html">Python automation: Mag-rename ng daan-daang file sa isang iglap</a></li><li><a href="payroll-computation-sa-javascript.html">Paano gumawa ng simpleng payroll calculator sa JavaScript</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

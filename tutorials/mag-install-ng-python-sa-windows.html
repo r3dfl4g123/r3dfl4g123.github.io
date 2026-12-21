@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paano mag-install ng Python sa Windows at patakbuhin ang unang script | TechTuro PH</title>
+<meta name="description" content="Gabay sa pag-install ng Python sa Windows 10 at 11, kasama ang pag-ayos ng &#x27;python is not recognized&#x27; na error.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/mag-install-ng-python-sa-windows.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html">Web Development</a></li><li><a href="../topics/programming.html" aria-current="page">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/programming.html">Programming</a></p>
+<article>
+<h1>Paano mag-install ng Python sa Windows at patakbuhin ang unang script</h1>
+<p class="meta">Programming &middot; Disyembre 21, 2026</p>
+
+<p>Ang <strong>Python</strong> ay isa sa pinakamadaling programming language para sa baguhan, at ginagamit ito sa automation, data analysis, web at AI.</p>
+<h2>Hakbang 1: I-download</h2>
+<p>Pumunta sa opisyal na site na <strong>python.org</strong>, pindutin ang <strong>Downloads</strong>, at i-download ang pinakabagong bersyon para sa Windows. Iwasan ang pag-download sa ibang site.</p>
+<h2>Hakbang 2: I-install (huwag laktawan ito)</h2>
+<p>Sa unang screen ng installer, <strong>lagyan ng check ang "Add python.exe to PATH"</strong> bago pindutin ang Install Now. Ito ang pinakamadalas makalimutan, at ito ang dahilan ng error na "python is not recognized".</p>
+<h2>Hakbang 3: I-check kung gumagana</h2>
+<p>Buksan ang <strong>Command Prompt</strong> (pindutin ang Windows key, i-type ang <code>cmd</code>) at i-type:</p>
+<pre><code>python --version</code></pre>
+<p>Dapat may lumabas na tulad ng <code>Python 3.x.x</code>.</p>
+<h2>Hakbang 4: Ang una mong script</h2>
+<p>Gumawa ng file na <code>hello.py</code> na may laman:</p>
+<pre><code>pangalan = input("Ano ang pangalan mo? ")
+print(f"Kumusta, {pangalan}! Maligayang pagdating sa Python.")</code></pre>
+<p>Sa Command Prompt, pumunta sa folder ng file at patakbuhin:</p>
+<pre><code>cd Desktop
+python hello.py</code></pre>
+<h2>Pag-install ng library gamit ang pip</h2>
+<p>Ang <code>pip</code> ang ginagamit para mag-install ng dagdag na library:</p>
+<pre><code>python -m pip install requests</code></pre>
+<h2>Kung "python is not recognized"</h2>
+<ol><li>Patakbuhin ulit ang installer, piliin ang <strong>Modify</strong>, at siguraduhing naka-check ang "Add Python to environment variables".</li><li>O kaya gamitin ang <code>py</code> sa halip na <code>python</code> (hal. <code>py hello.py</code>).</li><li>Isara at buksan ulit ang Command Prompt pagkatapos ng pagbabago.</li></ol>
+<h2>Magandang editor</h2>
+<p>I-install ang <strong>Visual Studio Code</strong> at ang Python extension nito para may kulay ang code, may auto-complete, at may Run button.</p>
+<p>Sunod: subukan ang <a href="python-auto-rename-ng-files.html">pag-automate ng pag-rename ng mga file gamit ang Python</a>.</p>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Programming</h2><ul><li><a href="python-auto-rename-ng-files.html">Python automation: Mag-rename ng daan-daang file sa isang iglap</a></li><li><a href="git-at-github-para-sa-baguhan.html">Git at GitHub para sa baguhan: commit, push at pull</a></li><li><a href="payroll-computation-sa-javascript.html">Paano gumawa ng simpleng payroll calculator sa JavaScript</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

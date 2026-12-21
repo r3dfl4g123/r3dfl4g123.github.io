@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python automation: Mag-rename ng daan-daang file sa isang iglap | TechTuro PH</title>
+<meta name="description" content="Gumawa ng maikling Python script na awtomatikong nagre-rename ng maraming file, tulad ng mga larawan o dokumento.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/python-auto-rename-ng-files.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html">Web Development</a></li><li><a href="../topics/programming.html" aria-current="page">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/programming.html">Programming</a></p>
+<article>
+<h1>Python automation: Mag-rename ng daan-daang file sa isang iglap</h1>
+<p class="meta">Programming &middot; Disyembre 21, 2026</p>
+
+<p>Nakakapagod mag-rename ng 200 na larawan isa-isa. Sa ilang linya ng Python, magagawa ito sa loob ng isang segundo. Ito ay magandang unang automation project.</p>
+<h2>Ang sitwasyon</h2>
+<p>May folder ka ng mga larawan na may pangalang tulad ng <code>IMG_20261201_083015.jpg</code>, at gusto mo silang gawing <code>outing-001.jpg</code>, <code>outing-002.jpg</code> at iba pa.</p>
+<h2>Ang script</h2>
+<pre><code>from pathlib import Path
+
+folder = Path(r"C:\Users\IkawMismo\Pictures\outing")
+prefix = "outing"
+
+files = sorted(p for p in folder.iterdir()
+               if p.suffix.lower() in {".jpg", ".jpeg", ".png"})
+
+for i, file in enumerate(files, start=1):
+    bagong_pangalan = f"{prefix}-{i:03d}{file.suffix.lower()}"
+    target = file.with_name(bagong_pangalan)
+    if target.exists():
+        print("Laktaw, may ganito nang file:", target.name)
+        continue
+    print(file.name, "-&gt;", bagong_pangalan)
+    file.rename(target)
+
+print("Tapos na!", len(files), "file ang na-proseso.")</code></pre>
+<h2>Paliwanag</h2>
+<ul>
+<li><code>Path(...)</code>: tinutukoy ang folder. Ang <code>r</code> bago ang string ay para hindi magulo ang backslash sa Windows path.</li>
+<li><code>sorted(...)</code>: inaayos ang mga file ayon sa pangalan para tama ang pagkakasunod.</li>
+<li><code>p.suffix.lower()</code>: kinukuha ang extension, para larawan lang ang galawin.</li>
+<li><code>{i:03d}</code>: ginagawang tatlong digit ang numero (001, 002...), para tama ang ayos kapag sinort.</li>
+<li>Ang <code>if target.exists()</code> ay pananggalang para hindi ma-overwrite ang file na may ganoon nang pangalan.</li>
+</ul>
+<h2>Subukan muna nang ligtas (dry run)</h2>
+<p>Bago totohanin, i-comment out muna ang <code>file.rename(target)</code> sa pamamagitan ng paglalagay ng <code>#</code> sa unahan. Makikita mo ang magiging bagong pangalan nang walang nababago. Kapag tama na, alisin ang <code>#</code> at patakbuhin ulit. Mas mabuti pa, <strong>kopyahin muna ang folder</strong> bilang backup.</p>
+<h2>Iba pang ideya</h2>
+<ul><li>Lagyan ng petsa ang pangalan gamit ang <code>file.stat().st_mtime</code> at <code>datetime</code></li><li>Ilipat ang mga file sa folder ayon sa extension (lahat ng PDF sa isang folder, larawan sa iba)</li><li>Palitan ang espasyo ng gitling sa lahat ng pangalan</li></ul>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Programming</h2><ul><li><a href="mag-install-ng-python-sa-windows.html">Paano mag-install ng Python sa Windows at patakbuhin ang unang script</a></li><li><a href="git-at-github-para-sa-baguhan.html">Git at GitHub para sa baguhan: commit, push at pull</a></li><li><a href="payroll-computation-sa-javascript.html">Paano gumawa ng simpleng payroll calculator sa JavaScript</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

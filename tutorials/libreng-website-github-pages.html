@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paano gumawa ng libreng website gamit ang GitHub Pages | TechTuro PH</title>
+<meta name="description" content="Step-by-step na gabay sa paggawa at pag-publish ng libreng website gamit ang GitHub Pages.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/libreng-website-github-pages.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html" aria-current="page">Web Development</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/web-development.html">Web Development</a></p>
+<article>
+<h1>Paano gumawa ng libreng website gamit ang GitHub Pages</h1>
+<p class="meta">Web Development &middot; Disyembre 21, 2026</p>
+
+<p>Isa sa pinakamadaling paraan para magkaroon ng sariling website nang walang bayad ay ang <strong>GitHub Pages</strong>. Ang site na binabasa mo ngayon ay naka-host dito.</p>
+<h2>1. Gumawa ng GitHub account at repository</h2>
+<p>Mag-sign up sa GitHub at gumawa ng bagong repository. Kung gusto mong nasa <code>username.github.io</code> mismo ang website, pangalanan ang repo nang eksaktong <code>username.github.io</code>. Kung project site lang, kahit anong pangalan ay pwede, at lalabas ito sa <code>username.github.io/pangalan-ng-repo/</code>. Para sa libreng account, dapat <strong>Public</strong> ang repo.</p>
+<h2>2. Maglagay ng index.html</h2>
+<p>Ang <code>index.html</code> ang unang file na binubuksan ng browser. Pwede mo itong i-upload gamit ang <strong>Add file &rarr; Upload files</strong> sa GitHub, o i-push gamit ang Git. Basahin ang <a href="../tutorials/git-at-github-para-sa-baguhan.html">Git at GitHub para sa baguhan</a>.</p>
+<h2>3. I-on ang GitHub Pages</h2>
+<p>Pumunta sa <strong>Settings &rarr; Pages</strong> ng repo. Sa "Build and deployment", piliin ang <strong>Deploy from a branch</strong>, ang <code>main</code> branch at ang <code>/ (root)</code> folder. I-save at maghintay ng isa o dalawang minuto.</p>
+<h2>4. Buksan ang site</h2>
+<p>Lalabas sa itaas ng Pages settings ang link ng site mo. Tuwing magpu-push ka ng pagbabago, awtomatikong maa-update ang site.</p>
+<h2>Mga karaniwang problema</h2>
+<ul><li><strong>404 "Site not found":</strong> Siguraduhing may <code>index.html</code> sa tamang folder at naka-on ang Pages.</li><li><strong>Walang CSS:</strong> Sa project site, gumamit ng relative path (hal. <code>style.css</code>), hindi path na nagsisimula sa <code>/</code>.</li><li><strong>Hindi agad nagbabago:</strong> I-refresh nang walang cache (Ctrl+Shift+R).</li><li><strong>Naaalis ang folder na may underscore:</strong> Magdagdag ng walang laman na file na <code>.nojekyll</code>.</li></ul>
+<h2>Sariling domain</h2>
+<p>Pwede kang bumili ng domain (hal. <code>.com</code>) at ikabit ito sa GitHub Pages sa parehong Settings page, sa "Custom domain". Libre pa rin ang hosting at may libreng HTTPS.</p>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Web Development</h2><ul><li><a href="html-para-sa-baguhan.html">HTML para sa baguhan: Gawin ang una mong web page</a></li><li><a href="css-flexbox-at-grid.html">CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout</a></li><li><a href="javascript-basics.html">JavaScript basics: Variables, function at events</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>

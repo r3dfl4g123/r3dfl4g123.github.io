@@ -21,3 +21,24 @@ h2{margin-top:36px}
 article{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:28px;max-width:760px}
 footer{border-top:1px solid var(--border);background:var(--card);padding:22px 0;color:var(--muted);font-size:.9rem}
 footer ul{list-style:none;display:flex;gap:16px;padding:0;margin:0 0 8px;flex-wrap:wrap}
+.hero{padding:8px 0 8px}
+.muted{color:var(--muted);margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chip{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--text);font-size:.95rem}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.topic{margin-top:44px}
+.topic-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.topic-head h2{margin:0}
+.tag{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin:0 0 6px!important;font-weight:600}
+.card h3 a{color:var(--text);text-decoration:none}
+.card h3 a:hover{color:var(--accent)}
+.crumbs{font-size:.9rem;color:var(--muted);margin:0 0 14px}
+.crumbs a{color:var(--muted)}
+article h2{margin-top:30px}
+article h3{margin-top:22px}
+pre{background:#0f1720;color:#e6edf3;padding:14px 16px;border-radius:8px;overflow-x:auto;font-size:.9rem;line-height:1.5}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+:not(pre)>code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:.92em}
+.related{max-width:760px;margin-top:24px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 28px 16px}
+.related h2{font-size:1.1rem}
+nav ul{gap:14px;font-size:.95rem}

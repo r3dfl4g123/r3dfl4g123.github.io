@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paano gumawa ng simpleng payroll calculator sa JavaScript | TechTuro PH</title>
+<meta name="description" content="Matutunan ang lohika ng payroll: gross pay, overtime, kaltas at net pay, at ang tamang paraan ng pagkalkula ng pera sa code.">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/payroll-computation-sa-javascript.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html">Web Development</a></li><li><a href="../topics/programming.html" aria-current="page">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/programming.html">Programming</a></p>
+<article>
+<h1>Paano gumawa ng simpleng payroll calculator sa JavaScript</h1>
+<p class="meta">Programming &middot; Disyembre 21, 2026</p>
+
+<p>Ang payroll calculator ay magandang practice project dahil may totoong lohika ito: pagkalkula, kondisyon at pagpapakita ng resulta.</p>
+<h2>1. Gross pay</h2>
+<pre><code>function grossPay(dailyRate, araw, otOras) {
+  const hourly = dailyRate / 8;
+  const overtime = otOras * hourly * 1.25; // regular na OT premium
+  return dailyRate * araw + overtime;
+}</code></pre>
+<h2>2. Mga kaltas</h2>
+<p>Ilagay ang mga rate sa isang hiwalay na object para madaling palitan kapag nagbago ang patakaran ng gobyerno:</p>
+<pre><code>const RATES = {
+  sss: 0.05,         // halimbawa lang, i-check ang pinakabagong table
+  philhealth: 0.025,
+  pagibig: 100,      // fixed na halaga, halimbawa
+};
+
+function kaltas(gross) {
+  return {
+    sss: gross * RATES.sss,
+    philhealth: gross * RATES.philhealth,
+    pagibig: RATES.pagibig,
+  };
+}</code></pre>
+<h2>3. Net pay</h2>
+<pre><code>function netPay(gross, deductions) {
+  const total = Object.values(deductions).reduce((a, b) =&gt; a + b, 0);
+  return gross - total;
+}</code></pre>
+<h2>Iwasan ang floating-point error</h2>
+<p>Sa JavaScript, <code>0.1 + 0.2</code> ay <code>0.30000000000000004</code>. Sa pera, mapanganib ito. Dalawang solusyon:</p>
+<ul><li>Kalkulahin sa <strong>sentimo</strong> (integer), saka hatiin sa 100 kapag ipapakita na.</li><li>I-round sa dulo: <code>Math.round(halaga * 100) / 100</code>.</li></ul>
+<h2>Ipakita nang maayos</h2>
+<pre><code>const peso = new Intl.NumberFormat("en-PH", { style: "currency", currency: "PHP" });
+console.log(peso.format(15234.5)); // ₱15,234.50</code></pre>
+<h2>Mga natutunan</h2>
+<ul><li>Ihiwalay ang pagkalkula sa UI para madaling i-test.</li><li>Ipakita ang buong breakdown sa payslip, hindi lang ang huling halaga.</li><li>Pang-aral lamang ang mga rate sa itaas. Para sa totoong payroll, sundin ang pinakabagong table ng SSS, PhilHealth, Pag-IBIG at BIR.</li></ul>
+
+</article>
+<aside class="related"><h2>Iba pang tutorial sa Programming</h2><ul><li><a href="mag-install-ng-python-sa-windows.html">Paano mag-install ng Python sa Windows at patakbuhin ang unang script</a></li><li><a href="python-auto-rename-ng-files.html">Python automation: Mag-rename ng daan-daang file sa isang iglap</a></li><li><a href="git-at-github-para-sa-baguhan.html">Git at GitHub para sa baguhan: commit, push at pull</a></li></ul></aside>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+</body>
+</html>
