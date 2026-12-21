@@ -13,7 +13,7 @@ DATE_ISO = "2026-12-21"
 
 # Chat widget (tawk.to). Paste the "Direct Chat Link" ID part here, e.g.
 # "https://embed.tawk.to/1234567890abcdef/1abc2def3". Leave empty to hide the chat.
-TAWK_SRC = ""
+TAWK_SRC = "https://embed.tawk.to/6b28e10840fe94440fd11fc5/default"
 
 ICONS = {
     "web-development": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>',
