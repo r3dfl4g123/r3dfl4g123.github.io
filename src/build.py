@@ -19,12 +19,15 @@ ICONS = {
     "web-development": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>',
     "programming": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg>',
     "windows": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>',
+    "cellphone": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>',
+    "office": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>',
     "seguridad": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
 }
-ACCENT = {"web-development": "#2563eb", "programming": "#7c3aed", "windows": "#0891b2", "seguridad": "#059669"}
+ACCENT = {"web-development": "#2563eb", "programming": "#7c3aed", "windows": "#0891b2", "seguridad": "#059669", "cellphone": "#ea580c", "office": "#db2777"}
 LOGO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/><path d="m13.5 6-3 12"/></svg>'
 SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>'
 TOPIC = {t[0]: t for t in TOPICS}
+NAV = {"web-development": "Web Dev", "windows": "Windows", "seguridad": "Seguridad"}
 
 
 def esc(s):
@@ -50,7 +53,7 @@ def page(path, title, desc, body, current=None, full_width=False):
     links = [f'<li><a href="{pre}index.html"{home_cur}>Home</a></li>']
     for slug, name, _ in TOPICS:
         cur = ' aria-current="page"' if current == slug else ""
-        links.append(f'<li><a href="{pre}topics/{slug}.html"{cur}>{name}</a></li>')
+        links.append(f'<li><a href="{pre}topics/{slug}.html"{cur}>{NAV.get(slug, name)}</a></li>')
     inner = body if full_width else f'<div class="wrap">{body}</div>'
     out = f"""<!DOCTYPE html>
 <html lang="fil">
@@ -123,7 +126,7 @@ page("index.html", f"{SITE} | Libreng tech tutorials sa Filipino",
 f"""<section class="hero"><div class="wrap">
 <span class="eyebrow"><span class="dot"></span>Libre at nasa wikang Filipino</span>
 <h1>Matuto ng tech, <span class="grad">sa wikang naiintindihan mo</span></h1>
-<p class="lead">Step-by-step na gabay sa web development, programming, Windows at online security. Para sa mga estudyante, nagtatrabaho, at sinumang gustong matuto.</p>
+<p class="lead">Step-by-step na gabay sa web development, programming, Windows, cellphone, Office apps at online security. Para sa mga estudyante, nagtatrabaho, at sinumang gustong matuto.</p>
 <label class="search">{SEARCH}<input id="search" type="search" placeholder="Maghanap ng tutorial, hal. Python, Wi-Fi, password..." aria-label="Maghanap ng tutorial"></label>
 <div class="stats"><span><strong>{len(ARTICLES)}</strong> tutorial</span><span><strong>{len(TOPICS)}</strong> topic</span><span><strong>100%</strong> libre</span></div>
 </div></section>

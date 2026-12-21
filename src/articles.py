@@ -521,3 +521,299 @@ add("pabilisin-ang-wifi-sa-bahay", "seguridad",
 <h2>Subukan ang bilis</h2>
 <p>Gumamit ng speed test site, halimbawa <strong>fast.com</strong> o <strong>speedtest.net</strong>. Subukan nang malapit sa router gamit ang cable, tapos sa Wi-Fi, para malaman kung ang Wi-Fi setup o ang internet plan mismo ang problema.</p>
 """)
+
+# ---------------- CELLPHONE ----------------
+TOPICS.append(("cellphone", "Cellphone", "Mga gabay para sa Android phone: storage, battery, seguridad at pagkonekta sa ibang device."))
+TOPICS.append(("office", "Office Apps", "Excel, Word, Google Docs, Sheets at Gmail: mga tip para mas mabilis matapos ang trabaho at assignment."))
+
+add("linisin-ang-storage-ng-android", "cellphone",
+"Paano magbakante ng storage sa Android phone",
+"Puno na ba ang phone mo? Mga ligtas na paraan para magbakante ng storage nang hindi nawawala ang mahahalagang file.",
+"""
+<p>Kapag puno ang storage, bumabagal ang phone, hindi makapag-update ng app, at hindi makapag-picture. Narito ang mga hakbang mula pinakamadali hanggang pinaka-epektibo.</p>
+<h2>1. Alamin kung ano ang kumakain ng espasyo</h2>
+<p>Pumunta sa <strong>Settings &rarr; Storage</strong> (sa ibang brand, <strong>Settings &rarr; Battery and device care &rarr; Storage</strong>). Makikita mo kung gaano kalaki ang kinukuha ng mga app, larawan, video at iba pa. Unahin ang pinakamalaki.</p>
+<h2>2. Gamitin ang Files by Google</h2>
+<p>Ang libreng app na <strong>Files by Google</strong> ay may tab na <strong>Clean</strong> na nagmumungkahi ng mga pwedeng burahin: duplicate na file, malalaking video, lumang na-download na file at mga junk file. Ipinapakita muna nito ang mga file bago burahin, kaya makakapili ka.</p>
+<h2>3. Linisin ang Downloads folder</h2>
+<p>Dito naiipon ang mga PDF, APK at video na isang beses mo lang binuksan. Buksan ang Files app, pumunta sa <strong>Downloads</strong>, at i-sort ayon sa laki.</p>
+<h2>4. Ang mga larawan at video sa chat apps</h2>
+<p>Ang Messenger, Viber at WhatsApp ay awtomatikong nagse-save ng mga larawan at video na natatanggap mo. Sa settings ng bawat app, i-off ang <strong>auto-download</strong> o <strong>save to gallery</strong>. Sa WhatsApp, may <strong>Settings &rarr; Storage and data &rarr; Manage storage</strong> na nagpapakita ng pinakamalalaking file bawat chat.</p>
+<h2>5. I-clear ang cache ng mabibigat na app</h2>
+<p>Pumunta sa <strong>Settings &rarr; Apps</strong>, piliin ang app (hal. Facebook, TikTok, Chrome), pindutin ang <strong>Storage</strong> at <strong>Clear cache</strong>. Ligtas ito: pansamantalang file lang ang nabubura. Huwag pindutin ang <strong>Clear data</strong> kung hindi mo gustong ma-logout at mabura ang settings ng app.</p>
+<h2>6. I-backup at burahin ang mga larawan</h2>
+<p>Sa <strong>Google Photos</strong>, i-on ang backup. Kapag na-backup na, may opsyon itong <strong>Free up space</strong> na nagbubura sa kopya sa phone ng mga larawang nasa cloud na. Siguraduhing tapos na ang backup bago gawin ito, at tandaan na may limitasyon ang libreng storage ng Google (15 GB, kahati ng Gmail at Drive).</p>
+<h2>7. Tanggalin ang hindi ginagamit na app</h2>
+<p>Sa Play Store, pindutin ang profile picture mo, piliin ang <strong>Manage apps &amp; device &rarr; Manage</strong>, at i-sort ayon sa <strong>Least used</strong>. Pwede ring i-on ang <strong>auto-archive</strong> na nag-aalis ng app na matagal nang hindi ginagamit pero iniiwan ang data mo.</p>
+<h2>8. Gumamit ng microSD card</h2>
+<p>Kung may slot ang phone mo, ilipat ang mga larawan, video at musika sa microSD card. Itakda rin ang camera na mag-save sa SD card.</p>
+<h2>Paalala</h2>
+<p>Iwasan ang mga "cleaner" o "booster" app na puno ng ads. Kadalasan, mas nakakabagal pa sila at humihingi ng hindi kailangang permission. Sapat na ang mga built-in na tool at ang Files by Google.</p>
+""")
+
+add("hanapin-ang-nawawalang-android-phone", "cellphone",
+"Nawala o nanakaw ang Android phone? Paano ito hanapin, i-lock at burahin",
+"Gamitin ang Google Find My Device para hanapin, patunugin, i-lock o burahin ang nawawalang Android phone.",
+"""
+<p>Ang pinakamahalagang oras ay ang mga unang minuto pagkatapos mawala ang phone. Ito ang gagawin, at kung paano maghanda <em>bago</em> pa mangyari ito.</p>
+<h2>Ihanda ngayon pa lang</h2>
+<ol><li>Siguraduhing naka-login ka sa <strong>Google account</strong> sa phone.</li><li>I-check na naka-on ang <strong>Find My Device</strong>: Settings &rarr; Security (o Google &rarr; All services &rarr; Find My Device).</li><li>Naka-on ang <strong>Location</strong>.</li><li>May <strong>screen lock</strong> ka: PIN, pattern, password o fingerprint.</li><li>Isulat ang <strong>IMEI</strong> ng phone sa ligtas na lugar. I-dial ang <code>*#06#</code> para makita ito. Nakasulat din ito sa kahon ng phone.</li></ol>
+<h2>Kapag nawala ang phone</h2>
+<p>Gamit ang ibang phone o computer, pumunta sa <strong>google.com/android/find</strong> at mag-login gamit ang parehong Google account. Pwede mo ring gamitin ang Find My Device app sa phone ng kapamilya.</p>
+<p>Makikita mo ang huling lokasyon at ang mga opsyong ito:</p>
+<ul><li><strong>Play sound:</strong> tutunog ang phone nang malakas nang 5 minuto, kahit naka-silent. Pinakamagamit kapag naiwan lang sa bahay o sa kotse.</li><li><strong>Secure device:</strong> ila-lock ang phone at pwede kang maglagay ng mensahe at numerong matatawagan, para maibalik ito ng nakapulot.</li><li><strong>Factory reset device:</strong> buburahin ang lahat ng laman. Gawin lang ito kapag sigurado kang hindi na maibabalik, dahil pagkatapos nito ay hindi mo na ito mahahanap gamit ang Find My Device.</li></ul>
+<h2>Kung patay o walang internet ang phone</h2>
+<p>Ipapakita ang <strong>huling alam na lokasyon</strong>. Sa mga mas bagong Android, may <strong>Find Hub</strong> (dating Find My Device network) na gumagamit ng ibang Android phone sa paligid para mahanap ang phone mo kahit offline ito, basta naka-on ang feature na ito sa settings.</p>
+<h2>Kung sigurado kang nanakaw</h2>
+<ol><li><strong>Huwag habulin nang mag-isa</strong> ang lokasyon. Ibigay ito sa pulis.</li><li><strong>Palitan ang password</strong> ng Google account, at ng mga app na naka-login sa phone, lalo na ang e-wallet at bank apps.</li><li><strong>Tawagan ang bangko at e-wallet</strong> sa opisyal na hotline para ma-block ang account kung kinakailangan.</li><li><strong>Tawagan ang telco</strong> para ma-block ang SIM at makakuha ng kapalit na SIM na may parehong numero.</li><li><strong>Mag-report sa pulis</strong> at ibigay ang IMEI.</li></ol>
+<h2>Para sa Samsung</h2>
+<p>Bukod sa Google, may sariling <strong>SmartThings Find</strong> ang Samsung sa smartthings.com/find, na gumagana kung naka-login ang Samsung account sa phone.</p>
+""")
+
+add("pahabain-ang-battery-life-ng-phone", "cellphone",
+"Paano pahabain ang battery life ng cellphone mo",
+"Mga totoong paraan para tumagal ang charge ng phone sa isang araw, at para hindi agad masira ang battery sa paglipas ng panahon.",
+"""
+<p>Dalawang magkaibang tanong ito: paano tatagal ang charge <strong>ngayong araw</strong>, at paano tatagal ang battery <strong>sa loob ng ilang taon</strong>. Pareho nating sasagutin.</p>
+<h2>Bahagi 1: Para tumagal ang charge ngayong araw</h2>
+<h3>Tingnan kung ano ang umuubos</h3>
+<p>Pumunta sa <strong>Settings &rarr; Battery</strong> (o Battery usage). Makikita mo kung aling app ang pinakamalakas kumain ng battery. Kung may app na hindi mo naman ginagamit pero mataas ang porsyento, i-restrict o i-uninstall ito.</p>
+<h3>Liwanag ng screen</h3>
+<p>Ang screen ang madalas na pinakamalaking konsumo. I-on ang <strong>Adaptive brightness</strong>, at gumamit ng <strong>dark mode</strong>, lalo na kung OLED o AMOLED ang screen ng phone mo.</p>
+<h3>Battery saver</h3>
+<p>I-on ang <strong>Battery Saver</strong> o <strong>Power saving mode</strong> kapag alam mong matagal ka bago makapag-charge. Nililimitahan nito ang background activity at pinapabagal ng kaunti ang phone.</p>
+<h3>Mahinang signal</h3>
+<p>Kapag mahina ang signal, mas malakas kumonsumo ang phone sa paghahanap ng signal. Kung nasa lugar kang walang signal nang matagal, i-on muna ang <strong>Airplane mode</strong>. Kung may maayos na Wi-Fi, mas matipid ito kaysa mobile data.</p>
+<h3>Iba pa</h3>
+<ul><li>Bawasan ang screen timeout, hal. 30 segundo.</li><li>I-off ang mga hindi kailangang notification.</li><li>I-off ang Bluetooth, NFC at location kapag hindi ginagamit (maliban kung kailangan mo para sa Find My Device).</li><li>I-update ang system at mga app; may mga update na nag-aayos ng battery drain.</li></ul>
+<h2>Bahagi 2: Para hindi agad masira ang battery</h2>
+<ul><li><strong>Iwasan ang init.</strong> Ito ang pinakamalaking kaaway ng lithium battery. Huwag iwan ang phone sa loob ng kotse sa tanghali, at huwag mag-games nang matagal habang naka-charge.</li><li><strong>Hindi kailangang hintaying 0%.</strong> Mas mabuti para sa battery ang madalas na maikling charge kaysa paubusin ito nang husto.</li><li><strong>Gamitin ang charging protection.</strong> Maraming bagong phone ang may opsyong huminto sa 80% o mag-charge nang dahan-dahan sa gabi (hal. <em>Adaptive charging</em> o <em>Protect battery</em>). I-on ito.</li><li><strong>Gumamit ng maayos na charger.</strong> Ang orihinal o certified na charger ang pinakaligtas. Iwasan ang napakamurang charger na walang brand.</li></ul>
+<h2>Kailan papalitan ang battery</h2>
+<p>Kung kalahating araw na lang tumatagal ang phone kahit kaunti ang gamit, kusang namamatay kahit may natitira pang porsyento, o <strong>bumubukol</strong> ang likod ng phone, panahon na para magpapalit sa isang mapagkakatiwalaang service center. Ang bumubukol na battery ay delikado: itigil agad ang paggamit at pag-charge nito.</p>
+""")
+
+add("ligtas-na-pag-download-ng-apps", "cellphone",
+"Paano malaman kung ligtas ang isang app bago i-download",
+"Mga palatandaan ng pekeng o mapanganib na app, at paano suriin ang permission at Play Protect sa Android.",
+"""
+<p>Maraming pekeng app ang nagpapanggap na sikat na laro, e-wallet o "pang-kita ng pera". Ang ilan ay nagnanakaw ng password o OTP. Ito ang mga dapat tingnan bago pindutin ang Install.</p>
+<h2>1. Mag-download lang sa opisyal na store</h2>
+<p>Sa Android, gamitin ang <strong>Google Play Store</strong> (o ang opisyal na store ng brand mo, tulad ng Galaxy Store). Iwasan ang pag-install ng <strong>APK</strong> mula sa link sa Facebook, Telegram o text. Ito ang pinakamadalas na paraan ng pagpasok ng malware.</p>
+<h2>2. Tingnan ang developer</h2>
+<p>Sa page ng app, tingnan ang pangalan ng developer sa ilalim ng pangalan ng app. Halimbawa, ang opisyal na app ng isang bangko ay dapat galing mismo sa bangko. Kung may dalawang app na halos magkapareho ang pangalan at logo, mag-ingat.</p>
+<h2>3. Basahin ang reviews, hindi lang ang rating</h2>
+<ul><li>Basahin ang <strong>pinakabagong</strong> at ang mga <strong>1-star</strong> na review.</li><li>Kahina-hinala ang maraming 5-star na review na halos pare-pareho ang pagkakasulat.</li><li>Tingnan ang bilang ng download at kung kailan huling na-update.</li></ul>
+<h2>4. Suriin ang permissions</h2>
+<p>Tanungin ang sarili: kailangan ba talaga ng app na ito ang hinihingi niya?</p>
+<ul><li>Ang flashlight o calculator app ay hindi kailangan ng access sa <strong>contacts</strong>, <strong>SMS</strong> o <strong>microphone</strong>.</li><li>Lubhang delikado ang app na humihingi ng <strong>Accessibility</strong> access o ng pahintulot na <strong>basahin ang SMS</strong> nang walang malinaw na dahilan, dahil magagamit ito para makuha ang OTP mo.</li></ul>
+<p>Para i-check ang permission ng mga naka-install na app: <strong>Settings &rarr; Security and privacy &rarr; Privacy &rarr; Permission manager</strong> (iba-iba ang eksaktong pangalan depende sa brand).</p>
+<h2>5. Panatilihing naka-on ang Play Protect</h2>
+<p>Sa Play Store, pindutin ang profile picture mo at piliin ang <strong>Play Protect</strong>. Siguraduhing naka-on ang <strong>Scan apps with Play Protect</strong>, at pindutin ang <strong>Scan</strong> paminsan-minsan.</p>
+<h2>Mga palatandaan na may masamang app na sa phone mo</h2>
+<ul><li>Biglang may mga ad na lumalabas kahit sa home screen</li><li>Mabilis maubos ang battery at data nang walang dahilan</li><li>May app na hindi mo matandaang na-install, o walang icon pero nasa listahan ng apps</li></ul>
+<p>Kung ganito, i-uninstall ang kahina-hinalang app, patakbuhin ang Play Protect scan, at palitan ang password ng mahahalagang account. Basahin din ang <a href="phishing-at-scam.html">paano makilala ang phishing at scam</a>.</p>
+""")
+
+add("screen-mirroring-phone-sa-tv", "cellphone",
+"Paano i-mirror o i-cast ang cellphone sa TV",
+"Tatlong paraan para mapanood sa TV ang nasa phone mo: Cast, Screen Mirroring at HDMI cable.",
+"""
+<p>Gusto mo bang mapanood sa malaking screen ang video, larawan o presentation mula sa phone? May tatlong pangunahing paraan, depende sa uri ng TV mo.</p>
+<h2>Mahalagang pagkakaiba: Cast vs Mirror</h2>
+<ul><li><strong>Cast:</strong> ipinapasa ng app (hal. YouTube, Netflix) ang video sa TV, at ang TV mismo ang kumukuha nito sa internet. Pwede mong gamitin ang phone sa ibang bagay, at hindi masyadong nauubos ang battery.</li><li><strong>Screen mirroring:</strong> kinokopya ang buong screen ng phone sa TV. Lahat ng nasa phone ay makikita, kasama ang notifications.</li></ul>
+<h2>Paraan 1: Cast (Google TV, Android TV, Chromecast)</h2>
+<ol><li>Ikonekta ang phone at TV sa <strong>parehong Wi-Fi</strong>.</li><li>Buksan ang app, halimbawa YouTube.</li><li>Pindutin ang <strong>Cast</strong> icon (parihaba na may parang signal ng Wi-Fi sa sulok).</li><li>Piliin ang TV mo.</li></ol>
+<h2>Paraan 2: Screen mirroring (Smart TV)</h2>
+<ol><li>Siguraduhing nasa parehong Wi-Fi ang phone at TV.</li><li>Hilahin pababa ang <strong>Quick Settings</strong> ng phone.</li><li>Hanapin ang <strong>Smart View</strong> (Samsung), <strong>Screen Cast</strong>, <strong>Cast</strong> o <strong>Screen mirroring</strong>. Iba-iba ang tawag depende sa brand.</li><li>Piliin ang TV at tanggapin ang request sa TV kung may lumabas.</li></ol>
+<p>Sa ilang TV, kailangan munang buksan ang <strong>Screen Mirroring</strong> o <strong>Miracast</strong> sa input menu ng TV.</p>
+<h2>Paraan 3: HDMI cable (para sa lumang TV)</h2>
+<p>Kung walang Wi-Fi feature ang TV pero may HDMI port, gumamit ng <strong>USB-C to HDMI adapter</strong>. Paalala: hindi lahat ng phone ay sumusuporta sa video output sa USB-C. Karaniwan itong gumagana sa mga mas mahal na modelo, kaya i-check muna ang specs ng phone mo bago bumili. Ang isa pang opsyon ay bumili ng murang streaming device (hal. Chromecast o Android TV box) at isaksak sa HDMI ng lumang TV.</p>
+<h2>Kung hindi gumagana</h2>
+<ul><li>I-double check na pareho ang Wi-Fi. Kadalasan, nasa 2.4 GHz ang isa at 5 GHz ang isa pa.</li><li>I-restart ang TV at phone.</li><li>Kung naputol-putol, lumapit sa router o gumamit ng Cast sa halip na mirroring.</li><li>May mga app (hal. ilang streaming service) na nagba-block ng screen mirroring dahil sa copyright. Gamitin ang Cast button ng app sa halip.</li></ul>
+""")
+
+add("ilipat-ang-files-mula-phone-papuntang-pc", "cellphone",
+"Paano ilipat ang larawan at file mula sa phone papunta sa computer",
+"Apat na madaling paraan para maglipat ng file sa pagitan ng Android phone at Windows PC: USB, Quick Share, cloud at email.",
+"""
+<p>Kailangan mo bang ilipat ang mga larawan para i-print, ang PDF para ipasa, o i-backup ang mga video? Ito ang mga pinakamadaling paraan.</p>
+<h2>Paraan 1: USB cable (pinakamabilis para sa maraming file)</h2>
+<ol><li>Isaksak ang phone sa computer gamit ang USB cable. Gumamit ng cable na pang-data, hindi pang-charge lang.</li><li>I-unlock ang phone. Hilahin pababa ang notification at pindutin ang <strong>USB charging this device</strong>.</li><li>Piliin ang <strong>File transfer</strong> o <strong>Transfer files / Android Auto</strong>.</li><li>Sa computer, buksan ang <strong>File Explorer</strong> (Windows + E). Lalabas ang phone sa ilalim ng <strong>This PC</strong>.</li><li>Ang mga larawan at video ay karaniwang nasa <code>Internal storage &rarr; DCIM &rarr; Camera</code>. Kopyahin ang mga ito papunta sa folder sa computer.</li></ol>
+<p>Kung hindi lumabas ang phone, subukan ang ibang cable o USB port, at siguraduhing naka-unlock ang phone.</p>
+<h2>Paraan 2: Quick Share (wireless)</h2>
+<p>Ang <strong>Quick Share</strong> ng Google at Samsung ay may libreng app para sa Windows. I-download ito mula sa opisyal na Android website, mag-login, at pwede ka nang magpadala ng file mula sa phone papunta sa PC nang walang cable, basta malapit ang dalawang device at naka-on ang Wi-Fi at Bluetooth.</p>
+<h2>Paraan 3: Cloud (Google Drive, Google Photos, OneDrive)</h2>
+<ul><li>I-upload ang file sa <strong>Google Drive</strong> mula sa phone, at i-download ito sa computer sa drive.google.com.</li><li>Kung naka-backup ang mga larawan sa <strong>Google Photos</strong>, buksan lang ang photos.google.com sa computer at i-download.</li></ul>
+<p>Maganda ito kapag malayo ang computer o kailangang ma-access ang file sa maraming device.</p>
+<h2>Paraan 4: Email o chat sa sarili</h2>
+<p>Para sa iisa o dalawang maliit na file, pinakamabilis minsan na i-email ito sa sarili mo, o ipadala sa sarili mong chat sa Messenger o Telegram (Saved Messages). Paalala: madalas na kino-compress ng chat apps ang larawan, kaya bumababa ang kalidad. Para sa mga larawang ipi-print, gumamit ng USB o cloud.</p>
+<h2>Alin ang pipiliin?</h2>
+<ul><li><strong>Daan-daang larawan o malalaking video:</strong> USB cable</li><li><strong>Ilang file, walang cable:</strong> Quick Share</li><li><strong>Kailangan sa ibang lugar o device:</strong> cloud</li><li><strong>Isang mabilis na dokumento:</strong> email</li></ul>
+""")
+
+# ---------------- OFFICE APPS ----------------
+add("excel-formulas-na-dapat-alam", "office",
+"10 Excel formulas na dapat alam ng bawat estudyante at empleyado",
+"Ang mga pinaka-ginagamit na formula sa Excel at Google Sheets, may halimbawa: SUM, AVERAGE, IF, COUNTIF, SUMIF, XLOOKUP at iba pa.",
+"""
+<p>Hindi mo kailangang kabisaduhin ang daan-daang formula. Ang sampung ito ang sumasagot sa karamihan ng pangangailangan sa eskwela at opisina. Gumagana rin ang lahat ng ito sa <strong>Google Sheets</strong>.</p>
+<p>Tandaan: bawat formula ay nagsisimula sa <code>=</code>. Ang <code>A2:A10</code> ay nangangahulugang mula cell A2 hanggang A10.</p>
+<h2>1. SUM: kabuuan</h2>
+<pre><code>=SUM(B2:B10)</code></pre>
+<h2>2. AVERAGE: karaniwan</h2>
+<pre><code>=AVERAGE(B2:B10)</code></pre>
+<h2>3. MIN at MAX: pinakamababa at pinakamataas</h2>
+<pre><code>=MIN(B2:B10)
+=MAX(B2:B10)</code></pre>
+<h2>4. COUNT at COUNTA: bilang</h2>
+<p><code>COUNT</code> ay nagbibilang ng cell na may numero; <code>COUNTA</code> ay nagbibilang ng lahat ng cell na hindi blangko.</p>
+<pre><code>=COUNTA(A2:A50)</code></pre>
+<h2>5. IF: kung ganito, gawin iyon</h2>
+<pre><code>=IF(B2&gt;=75, "Pasado", "Bagsak")</code></pre>
+<h2>6. COUNTIF: bilangin kung tugma sa kondisyon</h2>
+<pre><code>=COUNTIF(C2:C50, "Pasado")
+=COUNTIF(B2:B50, "&gt;=90")</code></pre>
+<h2>7. SUMIF: kabuuan kung tugma sa kondisyon</h2>
+<p>Halimbawa, kabuuan ng gastos sa kategoryang "Pagkain" (kategorya sa kolum A, halaga sa kolum B):</p>
+<pre><code>=SUMIF(A2:A100, "Pagkain", B2:B100)</code></pre>
+<h2>8. XLOOKUP: maghanap sa table</h2>
+<p>Hanapin ang presyo ng produktong nakasulat sa E2, kung saan nasa kolum A ang pangalan ng produkto at nasa kolum C ang presyo:</p>
+<pre><code>=XLOOKUP(E2, A2:A100, C2:C100, "Wala")</code></pre>
+<p>Kung lumang bersyon ng Excel ang gamit mo at walang XLOOKUP, gamitin ang <code>VLOOKUP</code>:</p>
+<pre><code>=VLOOKUP(E2, A2:C100, 3, FALSE)</code></pre>
+<p>Ang <code>3</code> ay ang ikatlong kolum ng table, at ang <code>FALSE</code> ay para eksaktong tugma lang ang kunin.</p>
+<h2>9. ROUND: i-round ang numero</h2>
+<pre><code>=ROUND(B2*0.12, 2)</code></pre>
+<h2>10. TEXTJOIN o &amp;: pagsamahin ang text</h2>
+<pre><code>=A2 &amp; " " &amp; B2
+=TEXTJOIN(", ", TRUE, A2:A5)</code></pre>
+<h2>Mga tip</h2>
+<ul><li>Pindutin ang <strong>F4</strong> habang nakapili ang cell reference para gawin itong <code>$A$2</code> (absolute), para hindi gumalaw kapag kinopya ang formula pababa.</li><li>I-double-click ang maliit na parisukat sa kanang ibabang sulok ng cell para kopyahin agad ang formula pababa.</li><li>Kapag may <code>#N/A</code> o <code>#VALUE!</code>, i-check kung tama ang range at kung numero talaga ang nasa cell (minsan text ang numerong kinopya mula sa ibang file).</li></ul>
+""")
+
+add("google-sheets-para-sa-budget", "office",
+"Gumawa ng simpleng budget tracker sa Google Sheets",
+"Step-by-step na paggawa ng libreng budget tracker sa Google Sheets na may kabuuan bawat kategorya at chart.",
+"""
+<p>Hindi kailangan ng bayad na app para ma-track ang gastos. Sa Google Sheets, makakagawa ka ng sariling budget tracker na nasa phone at computer mo.</p>
+<h2>Hakbang 1: Gumawa ng bagong sheet</h2>
+<p>Pumunta sa <strong>sheets.google.com</strong> at gumawa ng blank spreadsheet. Pangalanan ito, halimbawa "Budget 2027".</p>
+<h2>Hakbang 2: Ang talaan ng gastos</h2>
+<p>Sa unang row, isulat ang mga header:</p>
+<pre><code>A1: Petsa   B1: Paglalarawan   C1: Kategorya   D1: Halaga</code></pre>
+<p>Simula sa row 2, isulat ang bawat gastos. Halimbawa: <code>2027-01-03 | Bigas | Pagkain | 550</code>.</p>
+<h2>Hakbang 3: Dropdown para sa kategorya</h2>
+<p>Para pare-pareho ang pagkakasulat ng kategorya, piliin ang kolum C, pumunta sa <strong>Insert &rarr; Dropdown</strong>, at ilagay ang mga opsyon: Pagkain, Kuryente at Tubig, Pamasahe, Load at Internet, Eskwela, Iba pa.</p>
+<h2>Hakbang 4: Buod bawat kategorya</h2>
+<p>Sa ibang bahagi ng sheet (hal. kolum F at G), gumawa ng maliit na table:</p>
+<pre><code>F2: Pagkain           G2: =SUMIF(C:C, F2, D:D)
+F3: Kuryente at Tubig G3: =SUMIF(C:C, F3, D:D)
+F4: Pamasahe          G4: =SUMIF(C:C, F4, D:D)
+...
+F9: KABUUAN           G9: =SUM(G2:G8)</code></pre>
+<p>Kinukuha ng <code>SUMIF</code> ang kabuuan ng lahat ng gastos na tugma sa kategoryang nakasulat sa kolum F. Basahin ang <a href="excel-formulas-na-dapat-alam.html">10 Excel formulas</a> para sa iba pang formula.</p>
+<h2>Hakbang 5: Budget kumpara sa aktwal</h2>
+<p>Magdagdag ng kolum H na "Budget" kung saan isusulat mo ang plano bawat kategorya, at kolum I na "Natitira":</p>
+<pre><code>I2: =H2-G2</code></pre>
+<p>Para maging pula ang negatibo, piliin ang kolum I, pumunta sa <strong>Format &rarr; Conditional formatting</strong>, piliin ang "Less than", ilagay ang <code>0</code>, at piliin ang pulang kulay.</p>
+<h2>Hakbang 6: Chart</h2>
+<p>Piliin ang F1:G8 at pumunta sa <strong>Insert &rarr; Chart</strong>. Piliin ang <strong>Pie chart</strong> para makita kung saan napupunta ang pinakamalaking bahagi ng pera.</p>
+<h2>Gamitin sa phone</h2>
+<p>I-install ang <strong>Google Sheets</strong> app para makapagdagdag ng gastos kahit nasa labas ka. Para mas madali, ilagay ang pinakabagong gastos sa ibaba ng listahan at gamitin ang buong kolum (<code>C:C</code>, <code>D:D</code>) sa formula para awtomatikong kasama.</p>
+<h2>Tip</h2>
+<p>Gumawa ng bagong tab bawat buwan (i-right-click ang tab at piliin ang <strong>Duplicate</strong>), para makita mo ang pagbabago ng gastos buwan-buwan.</p>
+""")
+
+add("mail-merge-sa-word", "office",
+"Mail merge sa Microsoft Word: gumawa ng maraming sulat o certificate nang sabay",
+"Paano gumawa ng daan-daang personalized na sulat, certificate o ID gamit ang Mail Merge ng Word at listahan sa Excel.",
+"""
+<p>Kailangan mo bang gumawa ng 100 certificate na may iba-ibang pangalan? Sa halip na isa-isahin, gamitin ang <strong>Mail Merge</strong> ng Microsoft Word. Isang template at isang listahan lang ang kailangan.</p>
+<h2>Hakbang 1: Ihanda ang listahan sa Excel</h2>
+<p>Gumawa ng Excel file na ang unang row ay mga header, at bawat sumunod na row ay isang tao:</p>
+<pre><code>Pangalan        | Seksyon   | Parangal
+Juan Dela Cruz  | Rizal     | With Honors
+Maria Santos    | Bonifacio | With High Honors</code></pre>
+<p>Siguraduhing walang blangkong row sa gitna, at i-save at isara ang file.</p>
+<h2>Hakbang 2: Gawin ang template sa Word</h2>
+<p>Gumawa ng disenyo ng certificate o sulat. Iwanang blangko ang bahaging magbabago, tulad ng pangalan.</p>
+<h2>Hakbang 3: Simulan ang Mail Merge</h2>
+<ol><li>Pumunta sa tab na <strong>Mailings</strong>.</li><li>Pindutin ang <strong>Start Mail Merge</strong> at piliin ang <strong>Letters</strong>.</li><li>Pindutin ang <strong>Select Recipients &rarr; Use an Existing List</strong> at piliin ang Excel file. Piliin ang tamang sheet at siguraduhing naka-check ang "First row of data contains column headers".</li></ol>
+<h2>Hakbang 4: Ilagay ang mga field</h2>
+<p>I-click ang lugar kung saan dapat lumabas ang pangalan, tapos pindutin ang <strong>Insert Merge Field</strong> at piliin ang <strong>Pangalan</strong>. Lalabas ito bilang <code>&laquo;Pangalan&raquo;</code>. Gawin din ito sa ibang field. Pwede mong i-format ang field (font, laki, kulay) gaya ng ordinaryong text.</p>
+<h2>Hakbang 5: Silipin ang resulta</h2>
+<p>Pindutin ang <strong>Preview Results</strong> at gamitin ang mga arrow para makita ang bawat tao. I-check kung may mahabang pangalan na lumalampas sa linya.</p>
+<h2>Hakbang 6: Tapusin</h2>
+<p>Pindutin ang <strong>Finish &amp; Merge</strong>:</p>
+<ul><li><strong>Edit Individual Documents:</strong> gagawa ng bagong Word file na may isang page bawat tao. Pwede mo pa itong i-edit o i-save bilang PDF.</li><li><strong>Print Documents:</strong> diretsong ipi-print.</li><li><strong>Send Email Messages:</strong> ipapadala bilang email (kailangan ng Outlook na naka-setup at kolum ng email address).</li></ul>
+<h2>Mga karaniwang problema</h2>
+<ul><li><strong>Maling format ng petsa o numero</strong> (hal. 0.5 sa halip na 50%): mas madaling gawing text ang kolum sa Excel bago mag-merge.</li><li><strong>Hindi nagbabago ang pangalan sa bawat page:</strong> siguraduhing Insert Merge Field ang ginamit mo at hindi tinype nang mano-mano.</li><li><strong>Walang Mailings tab sa Google Docs:</strong> sa Google Docs, kailangan ng add-on para sa mail merge, kaya mas madali ito sa Word.</li></ul>
+""")
+
+add("google-docs-tips", "office",
+"12 Google Docs tips na magpapabilis sa paggawa ng assignment at report",
+"Mga hindi gaanong alam na feature ng Google Docs: voice typing, version history, suggesting mode, offline mode at iba pa.",
+"""
+<p>Libre ang Google Docs at awtomatikong nase-save sa cloud. Pero marami itong feature na hindi alam ng karamihan. Ito ang mga pinaka-kapaki-pakinabang.</p>
+<h2>Pagsusulat</h2>
+<ol>
+<li><strong>Voice typing:</strong> <strong>Tools &rarr; Voice typing</strong> (o Ctrl + Shift + S sa Chrome). Magsalita at isusulat ito ng Docs. Magandang paraan para sa unang draft.</li>
+<li><strong>Explore at research:</strong> sa ilang account may <strong>Tools &rarr; Explore</strong> para maghanap ng impormasyon at larawan nang hindi umaalis sa dokumento.</li>
+<li><strong>Paste without formatting:</strong> <strong>Ctrl + Shift + V</strong> para ma-paste ang text na kinopya sa website nang hindi nadadala ang kakaibang font at kulay.</li>
+<li><strong>Word count:</strong> <strong>Ctrl + Shift + C</strong>. Pwede ring i-on ang "Display word count while typing".</li>
+</ol>
+<h2>Pag-aayos ng dokumento</h2>
+<ol start="5">
+<li><strong>Headings at outline:</strong> gamitin ang <strong>Heading 1</strong> at <strong>Heading 2</strong> mula sa style menu sa halip na palakihin lang ang font. Lalabas ang mga ito sa <strong>Document outline</strong> sa kaliwa para mabilis kang makalipat sa bawat bahagi.</li>
+<li><strong>Table of contents:</strong> <strong>Insert &rarr; Table of contents</strong>. Awtomatiko itong gagawa mula sa iyong mga heading.</li>
+<li><strong>Page numbers:</strong> <strong>Insert &rarr; Page numbers</strong>.</li>
+<li><strong>Citations:</strong> <strong>Tools &rarr; Citations</strong> para gumawa ng bibliography sa APA o MLA format.</li>
+</ol>
+<h2>Pakikipagtulungan</h2>
+<ol start="9">
+<li><strong>Suggesting mode:</strong> sa kanang itaas, palitan ang "Editing" sa <strong>Suggesting</strong>. Lahat ng pagbabago mo ay magiging mungkahi na pwedeng tanggapin o tanggihan ng may-ari. Magandang gamitin kapag nagwawasto ng gawa ng kagrupo.</li>
+<li><strong>Comments at @mention:</strong> piliin ang text, pindutin ang <strong>Ctrl + Alt + M</strong>, at i-type ang <code>@</code> at email ng kagrupo para ma-notify siya.</li>
+<li><strong>Version history:</strong> <strong>File &rarr; Version history &rarr; See version history</strong>. Makikita mo ang lahat ng lumang bersyon at kung sino ang nagbago. Kung may nabura nang hindi sinasadya, pwede mong ibalik ang lumang bersyon.</li>
+</ol>
+<h2>Offline at pag-export</h2>
+<ol start="12">
+<li><strong>Offline mode at PDF:</strong> sa Chrome, i-on ang <strong>File &rarr; Make available offline</strong> para makapag-edit kahit walang internet. Para ipasa ang gawa, gamitin ang <strong>File &rarr; Download &rarr; PDF Document</strong> para hindi magulo ang format sa computer ng guro o boss mo.</li>
+</ol>
+<h2>Bonus: keyboard shortcuts</h2>
+<p>Pindutin ang <strong>Ctrl + /</strong> para makita ang buong listahan ng keyboard shortcut ng Google Docs. Basahin din ang <a href="windows-keyboard-shortcuts.html">25 Windows keyboard shortcuts</a>.</p>
+""")
+
+add("gmail-tips-para-maayos-ang-inbox", "office",
+"Gmail tips: paano ayusin ang magulong inbox",
+"Mga paraan para hindi malunod sa email: search operators, labels, filters, Undo Send, Schedule send at pag-unsubscribe.",
+"""
+<p>Libo-libong unread email? Narito ang mga tool ng Gmail para mahanap agad ang kailangan mo at mabawasan ang kalat.</p>
+<h2>1. Maghanap nang mas matalino (search operators)</h2>
+<p>I-type ang mga ito sa search bar ng Gmail:</p>
+<ul>
+<li><code>from:boss@kumpanya.com</code>: lahat ng email mula sa taong ito</li>
+<li><code>has:attachment</code>: may kasamang file</li>
+<li><code>filename:pdf</code>: may kasamang PDF</li>
+<li><code>larger:10M</code>: mas malaki sa 10 MB, para magbakante ng storage</li>
+<li><code>older_than:1y</code>: mas matanda sa isang taon</li>
+<li><code>is:unread</code>: hindi pa nababasa</li>
+</ul>
+<p>Pwede mo silang pagsamahin: <code>has:attachment larger:5M older_than:1y</code>.</p>
+<h2>2. Labels sa halip na folders</h2>
+<p>Sa kaliwang menu, pindutin ang <strong>+</strong> sa tabi ng Labels para gumawa ng label tulad ng "Eskwela", "Trabaho" o "Bills". Ang isang email ay pwedeng may higit sa isang label.</p>
+<h2>3. Filters: awtomatikong pag-aayos</h2>
+<ol><li>Pindutin ang icon sa kanan ng search bar (Show search options).</li><li>Ilagay ang kondisyon, hal. ang email ng sender sa "From".</li><li>Pindutin ang <strong>Create filter</strong>.</li><li>Piliin ang gagawin: lagyan ng label, i-archive (Skip the Inbox), o markahang read.</li></ol>
+<p>Halimbawa: lahat ng email mula sa online shop ay awtomatikong lalagyan ng label na "Shopping" at hindi na papasok sa inbox.</p>
+<h2>4. Archive sa halip na delete</h2>
+<p>Ang <strong>Archive</strong> ay nag-aalis ng email sa inbox pero hindi ito binubura. Mahahanap mo pa rin ito gamit ang search o sa <strong>All Mail</strong>. Ito ang sikreto ng malinis na inbox nang walang takot na mawala ang mahalagang email.</p>
+<h2>5. Mag-unsubscribe</h2>
+<p>Sa mga newsletter at promo, may <strong>Unsubscribe</strong> na link sa itaas ng email, malapit sa pangalan ng sender. Mas mabuti ito kaysa paulit-ulit na pagbura.</p>
+<h2>6. Undo Send</h2>
+<p>Pumunta sa <strong>Settings (gear icon) &rarr; See all settings &rarr; General &rarr; Undo Send</strong> at itakda ito sa 30 segundo. Magkakaroon ka ng oras para bawiin ang email na naipadala nang may mali.</p>
+<h2>7. Schedule send</h2>
+<p>Sa tabi ng Send button, pindutin ang maliit na arrow at piliin ang <strong>Schedule send</strong> para maipadala ang email sa tamang oras, hal. alas-8 ng umaga sa susunod na Lunes.</p>
+<h2>8. Mga template</h2>
+<p>I-on ang <strong>Templates</strong> sa Settings &rarr; Advanced. Pagkatapos, kapag gumagawa ng email, pindutin ang tatlong tuldok &rarr; <strong>Templates</strong> para i-save at gamitin ulit ang madalas mong isulat na sagot.</p>
+<h2>Seguridad</h2>
+<p>Ang Gmail mo ang susi sa halos lahat ng account mo, dahil dito pumupunta ang password reset. I-on ang <a href="two-step-verification.html">2-Step Verification</a> at mag-ingat sa <a href="phishing-at-scam.html">phishing</a>.</p>
+""")

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 Excel formulas na dapat alam ng bawat estudyante at empleyado | TechTuro PH</title>
+<meta name="description" content="Ang mga pinaka-ginagamit na formula sa Excel at Google Sheets, may halimbawa: SUM, AVERAGE, IF, COUNTIF, SUMIF, XLOOKUP at iba pa.">
+<meta property="og:title" content="10 Excel formulas na dapat alam ng bawat estudyante at empleyado | TechTuro PH">
+<meta property="og:description" content="Ang mga pinaka-ginagamit na formula sa Excel at Google Sheets, may halimbawa: SUM, AVERAGE, IF, COUNTIF, SUMIF, XLOOKUP at iba pa.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/excel-formulas-na-dapat-alam.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M11 12l-4 4 4 4M21 12l4 4-4 4M18 9l-4 14' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav">
+<a class="brand" href="../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/><path d="m13.5 6-3 12"/></svg></span><span>TechTuro <b>PH</b></span></a>
+<ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html">Web Dev</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows</a></li><li><a href="../topics/seguridad.html">Seguridad</a></li><li><a href="../topics/cellphone.html">Cellphone</a></li><li><a href="../topics/office.html" aria-current="page">Office Apps</a></li></ul>
+</div></header>
+<main>
+<div class="wrap"><div class="page-head" style="padding-bottom:20px"><p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/office.html">Office Apps</a></p></div>
+<div class="article-layout" style="--accent:#db2777">
+<article class="post">
+<header class="post-head"><span class="tag">Office Apps</span><h1>10 Excel formulas na dapat alam ng bawat estudyante at empleyado</h1>
+<div class="post-meta"><span class="pill">Office Apps</span><span>Disyembre 21, 2026</span><span>2 minutong basa</span></div></header>
+
+<p>Hindi mo kailangang kabisaduhin ang daan-daang formula. Ang sampung ito ang sumasagot sa karamihan ng pangangailangan sa eskwela at opisina. Gumagana rin ang lahat ng ito sa <strong>Google Sheets</strong>.</p>
+<p>Tandaan: bawat formula ay nagsisimula sa <code>=</code>. Ang <code>A2:A10</code> ay nangangahulugang mula cell A2 hanggang A10.</p>
+<h2>1. SUM: kabuuan</h2>
+<pre><code>=SUM(B2:B10)</code></pre>
+<h2>2. AVERAGE: karaniwan</h2>
+<pre><code>=AVERAGE(B2:B10)</code></pre>
+<h2>3. MIN at MAX: pinakamababa at pinakamataas</h2>
+<pre><code>=MIN(B2:B10)
+=MAX(B2:B10)</code></pre>
+<h2>4. COUNT at COUNTA: bilang</h2>
+<p><code>COUNT</code> ay nagbibilang ng cell na may numero; <code>COUNTA</code> ay nagbibilang ng lahat ng cell na hindi blangko.</p>
+<pre><code>=COUNTA(A2:A50)</code></pre>
+<h2>5. IF: kung ganito, gawin iyon</h2>
+<pre><code>=IF(B2&gt;=75, "Pasado", "Bagsak")</code></pre>
+<h2>6. COUNTIF: bilangin kung tugma sa kondisyon</h2>
+<pre><code>=COUNTIF(C2:C50, "Pasado")
+=COUNTIF(B2:B50, "&gt;=90")</code></pre>
+<h2>7. SUMIF: kabuuan kung tugma sa kondisyon</h2>
+<p>Halimbawa, kabuuan ng gastos sa kategoryang "Pagkain" (kategorya sa kolum A, halaga sa kolum B):</p>
+<pre><code>=SUMIF(A2:A100, "Pagkain", B2:B100)</code></pre>
+<h2>8. XLOOKUP: maghanap sa table</h2>
+<p>Hanapin ang presyo ng produktong nakasulat sa E2, kung saan nasa kolum A ang pangalan ng produkto at nasa kolum C ang presyo:</p>
+<pre><code>=XLOOKUP(E2, A2:A100, C2:C100, "Wala")</code></pre>
+<p>Kung lumang bersyon ng Excel ang gamit mo at walang XLOOKUP, gamitin ang <code>VLOOKUP</code>:</p>
+<pre><code>=VLOOKUP(E2, A2:C100, 3, FALSE)</code></pre>
+<p>Ang <code>3</code> ay ang ikatlong kolum ng table, at ang <code>FALSE</code> ay para eksaktong tugma lang ang kunin.</p>
+<h2>9. ROUND: i-round ang numero</h2>
+<pre><code>=ROUND(B2*0.12, 2)</code></pre>
+<h2>10. TEXTJOIN o &amp;: pagsamahin ang text</h2>
+<pre><code>=A2 &amp; " " &amp; B2
+=TEXTJOIN(", ", TRUE, A2:A5)</code></pre>
+<h2>Mga tip</h2>
+<ul><li>Pindutin ang <strong>F4</strong> habang nakapili ang cell reference para gawin itong <code>$A$2</code> (absolute), para hindi gumalaw kapag kinopya ang formula pababa.</li><li>I-double-click ang maliit na parisukat sa kanang ibabang sulok ng cell para kopyahin agad ang formula pababa.</li><li>Kapag may <code>#N/A</code> o <code>#VALUE!</code>, i-check kung tama ang range at kung numero talaga ang nasa cell (minsan text ang numerong kinopya mula sa ibang file).</li></ul>
+
+</article>
+<aside class="sidebar">
+<div class="side-box toc"><h4>Nilalaman</h4><ul id="toc"></ul></div>
+<div class="side-box chat-cta"><h4>May tanong?</h4><p>Hindi gumana ang isang hakbang? Magtanong ka at tutulungan ka namin.</p><a class="btn btn-light" href="../contact.html" data-open-chat>Mag-chat sa amin</a></div>
+<div class="side-box"><h4>Iba pa sa Office Apps</h4><ul><li><a href="google-sheets-para-sa-budget.html">Gumawa ng simpleng budget tracker sa Google Sheets</a></li><li><a href="mail-merge-sa-word.html">Mail merge sa Microsoft Word: gumawa ng maraming sulat o certificate nang sabay</a></li><li><a href="google-docs-tips.html">12 Google Docs tips na magpapabilis sa paggawa ng assignment at report</a></li><li><a href="gmail-tips-para-maayos-ang-inbox.html">Gmail tips: paano ayusin ang magulong inbox</a></li></ul></div>
+</aside>
+</div></div>
+</main>
+<footer class="site-footer"><div class="wrap foot">
+<div><strong style="color:var(--text)">TechTuro PH</strong> &middot; Libreng tech tutorials sa wikang Filipino. &copy; 2026</div>
+<ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>
+</div></footer>
+<script src="../assets/site.js" defer></script>
+<script>var Tawk_API=Tawk_API||{},Tawk_LoadStart=new Date();(function(){var s1=document.createElement('script'),s0=document.getElementsByTagName('script')[0];s1.async=true;s1.src='https://embed.tawk.to/6b28e10840fe94440fd11fc5/default';s1.charset='UTF-8';s1.setAttribute('crossorigin','*');s0.parentNode.insertBefore(s1,s0);})();</script>
+</body>
+</html>
