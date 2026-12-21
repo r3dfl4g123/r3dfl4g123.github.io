@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paano ko ginawa ang simpleng payroll system | r3dfl4g123</title>
+<meta name="description" content="Paliwanag sa lohika ng isang simpleng web-based payroll system: gross pay, kaltas, at net pay.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="../index.html">r3dfl4g123</a><ul><li><a href="../index.html">Home</a></li><li><a href="../blog/index.html">Blog</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<article><h1>Paano ko ginawa ang simpleng payroll system</h1>
+<p class="meta">Behind the project &middot; Disyembre 2026</p>
+<p>Ang <a href="https://r3dfl4g123.github.io/payroll-system/">Employee Payroll System</a> ay ginawa ko para maintindihan kung paano kinakalkula ang sahod. Ito ang pangunahing lohika.</p>
+<h2>1. Gross pay</h2>
+<p>Ang batayan ay ang rate at ang dami ng oras o araw na pinasukan: <code>gross = rate &times; araw</code>, dagdag ang overtime kung meron (<code>overtime = oras ng OT &times; hourly rate &times; multiplier</code>).</p>
+<h2>2. Mga kaltas</h2>
+<p>Ibinabawas ang mga kontribusyon (tulad ng SSS, PhilHealth, at Pag-IBIG), withholding tax, at iba pang deduction tulad ng utang o cash advance. Sa isang project para sa pag-aaral, mainam na ilagay ang mga rate sa isang hiwalay na setting para madaling palitan kapag nagbago ang batas.</p>
+<h2>3. Net pay</h2>
+<p><code>net = gross &minus; kabuuang kaltas</code>. Ito ang talagang matatanggap ng empleyado.</p>
+<h2>Mga natutunan ko</h2>
+<ul><li><strong>Iwasan ang floating-point error.</strong> Mas ligtas kalkulahin ang pera sa sentimo (integer) saka hatiin sa 100 kapag ipapakita na.</li><li><strong>Ihiwalay ang computation sa UI</strong> para madaling i-test.</li><li><strong>Ipakita ang breakdown</strong> sa payslip, hindi lang ang huling halaga, para malinaw sa empleyado.</li></ul>
+<p><em>Paalala: Pang-aral lang ang project na ito. Para sa totoong payroll, sundin ang pinakabagong rate mula sa BIR, SSS, PhilHealth, at Pag-IBIG.</em></p>
+</article>
+</div></main>
+<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 r3dfl4g123. Lahat ng karapatan ay nakalaan.</div></footer>
+</body>
+</html>
