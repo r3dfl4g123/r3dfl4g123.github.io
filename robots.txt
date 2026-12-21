@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /src/
 
 Sitemap: https://r3dfl4g123.github.io/sitemap.xml

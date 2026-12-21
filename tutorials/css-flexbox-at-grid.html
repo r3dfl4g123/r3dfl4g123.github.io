@@ -5,16 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout | TechTuro PH</title>
 <meta name="description" content="Matutunan kung kailan gagamitin ang Flexbox at kailan ang CSS Grid, may mga halimbawang pwedeng kopyahin.">
+<meta property="og:title" content="CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout | TechTuro PH">
+<meta property="og:description" content="Matutunan kung kailan gagamitin ang Flexbox at kailan ang CSS Grid, may mga halimbawang pwedeng kopyahin.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4f46e5">
 <link rel="canonical" href="https://r3dfl4g123.github.io/tutorials/css-flexbox-at-grid.html">
-<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M11 12l-4 4 4 4M21 12l4 4-4 4M18 9l-4 14' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="../index.html">TechTuro PH</a><ul><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html" aria-current="page">Web Development</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul></nav></div></header>
-<main><div class="wrap">
-<p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/web-development.html">Web Development</a></p>
-<article>
-<h1>CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout</h1>
-<p class="meta">Web Development &middot; Disyembre 21, 2026</p>
+<header class="site-header"><div class="wrap nav">
+<a class="brand" href="../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/><path d="m13.5 6-3 12"/></svg></span><span>TechTuro <b>PH</b></span></a>
+<ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../topics/web-development.html" aria-current="page">Web Development</a></li><li><a href="../topics/programming.html">Programming</a></li><li><a href="../topics/windows.html">Windows at Computer</a></li><li><a href="../topics/seguridad.html">Internet at Seguridad</a></li></ul>
+</div></header>
+<main>
+<div class="wrap"><div class="page-head" style="padding-bottom:20px"><p class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/web-development.html">Web Development</a></p></div>
+<div class="article-layout" style="--accent:#2563eb">
+<article class="post">
+<header class="post-head"><span class="tag">Web Development</span><h1>CSS Flexbox at Grid: Madaling paraan ng pag-aayos ng layout</h1>
+<div class="post-meta"><span class="pill">Web Development</span><span>Disyembre 21, 2026</span><span>2 minutong basa</span></div></header>
 
 <p>Dati, mahirap ayusin ang layout ng website. Ngayon, dalawang feature ng CSS ang halos sumasagot sa lahat: <strong>Flexbox</strong> at <strong>Grid</strong>.</p>
 <h2>Kailan gagamitin ang alin</h2>
@@ -73,8 +82,18 @@ footer  { grid-area: footer; }
 <p>Pwede mong pagsamahin ang dalawa: Grid para sa malaking layout ng page, Flexbox para sa maliliit na bahagi sa loob nito. Gamitin ang <strong>Inspect</strong> (pindutin ang F12) sa Chrome para makita ang mga grid at flex line habang nag-aayos.</p>
 
 </article>
-<aside class="related"><h2>Iba pang tutorial sa Web Development</h2><ul><li><a href="html-para-sa-baguhan.html">HTML para sa baguhan: Gawin ang una mong web page</a></li><li><a href="javascript-basics.html">JavaScript basics: Variables, function at events</a></li><li><a href="libreng-website-github-pages.html">Paano gumawa ng libreng website gamit ang GitHub Pages</a></li></ul></aside>
-</div></main>
-<footer><div class="wrap"><ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>&copy; 2026 TechTuro PH. Mga libreng tech tutorial sa wikang Filipino.</div></footer>
+<aside class="sidebar">
+<div class="side-box toc"><h4>Nilalaman</h4><ul id="toc"></ul></div>
+<div class="side-box chat-cta"><h4>May tanong?</h4><p>Hindi gumana ang isang hakbang? Magtanong ka at tutulungan ka namin.</p><a class="btn btn-light" href="../contact.html" data-open-chat>Makipag-ugnayan</a></div>
+<div class="side-box"><h4>Iba pa sa Web Development</h4><ul><li><a href="html-para-sa-baguhan.html">HTML para sa baguhan: Gawin ang una mong web page</a></li><li><a href="javascript-basics.html">JavaScript basics: Variables, function at events</a></li><li><a href="libreng-website-github-pages.html">Paano gumawa ng libreng website gamit ang GitHub Pages</a></li></ul></div>
+</aside>
+</div></div>
+</main>
+<footer class="site-footer"><div class="wrap foot">
+<div><strong style="color:var(--text)">TechTuro PH</strong> &middot; Libreng tech tutorials sa wikang Filipino. &copy; 2026</div>
+<ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy Policy</a></li></ul>
+</div></footer>
+<script src="../assets/site.js" defer></script>
+
 </body>
 </html>
